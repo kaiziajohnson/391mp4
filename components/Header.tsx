@@ -1,5 +1,3 @@
-
-
 import Link from "next/link"
 
 
@@ -16,7 +14,7 @@ export default function Header() {
                     <Link href={`/about`} className = {linkStyling}>About My MP-4</Link>
 
                 </li>
-                <Link href={`/`} className = {linkStyling}>Get Cats!</Link>
+                <Link href={`/cats`} className = {linkStyling}>Get Cats!</Link>
             </ul>
 
         </nav>
